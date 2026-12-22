@@ -8,6 +8,26 @@ Reservar espacio natural y despejado para una posible rotulación posterior, pre
 
 No añadir titulares, diálogos, rótulos, números ni marcas de agua salvo petición expresa del usuario. Las flechas u otros recursos gráficos sin letras pueden emplearse cuando ayuden a dirigir la mirada. No generar versiones adicionales con texto ni un collage de opciones.
 
+## Localización tras la aprobación
+
+Cuando el usuario apruebe explícitamente la miniatura elegida escribiendo **APROBADA**, preparar cinco versiones de esa imagen: inglés, hindi, español, portugués y árabe. La palabra citada al explicar esta regla no activa la aprobación. Antes de la aprobación, seguir con las opciones y correcciones solicitadas, sin generar todavía las traducciones.
+
+Usar estos mercados base para los elementos que puedan relacionarse con un país:
+
+| Idioma | Mercado base | Moneda nacional | Bandera |
+| --- | --- | --- | --- |
+| Inglés | Estados Unidos | Dólar estadounidense, USD, $ | Estados Unidos |
+| Hindi | India | Rupia india, INR, ₹ | India |
+| Español | México | Peso mexicano, MXN, MX$ | México |
+| Portugués | Brasil | Real brasileño, BRL, R$ | Brasil |
+| Árabe | Egipto | Libra egipcia, EGP, ج.م | Egipto |
+
+Traducir de forma natural los textos existentes y adaptar las monedas, banderas u otros elementos nacionales que ya estén presentes a su mercado correspondiente. No introducir banderas o monedas si la miniatura no las incluye. Conservar la identidad de los personajes, la composición aprobada, la acción y la jerarquía visual. Los símbolos propios de Roblox y los elementos sin relación nacional conservan su función.
+
+Mantener la rotulación legible, el sentido de lectura y la escritura correctos en devanagari y árabe. La localización del texto no implica voltear los personajes o cambiar la escena. Si la imagen aprobada no tiene texto, no añadir nuevos titulares por el hecho de localizarla.
+
+Entregar cinco imágenes independientes, una por idioma. Reutilizar la imagen aprobada cuando una versión no requiera cambios visuales; las cinco localizaciones no son cinco conceptos nuevos. El usuario puede modificar los mercados base para una entrega concreta.
+
 ## Prioridad narrativa: clic y curiosidad
 
 Priorizar el clic y el «morbo» entendido como curiosidad ante situaciones incómodas, secretos, vergüenza, conflictos o consecuencias que generen una pregunta inmediata. Elegir un momento concreto y visualmente claro, con reacciones legibles y un objeto o gesto que explique el problema.
