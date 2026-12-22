@@ -8,6 +8,26 @@ Formato actual: **dos opciones independientes, ambas sin texto y con espacio lib
 
 Los cinco nombres JPG de la tabla son una propuesta para organizar las imágenes originales del chat; esos archivos todavía no están incorporados. Hay cuatro recreaciones vectoriales SVG disponibles en esta carpeta. Son esquemas de composición y no conservan el acabado 3D, las poses ni todos los detalles de los originales. La referencia del bebé con «500 IQ» sigue pendiente como archivo.
 
+## Localización tras la aprobación
+
+Cuando el usuario apruebe explícitamente la miniatura elegida escribiendo **APROBADA**, preparar cinco versiones de esa imagen: inglés, hindi, español, portugués y árabe. La palabra citada al explicar esta regla no activa la aprobación. Antes de la aprobación, seguir con las opciones y correcciones solicitadas, sin generar todavía las traducciones.
+
+Usar estos mercados base para los elementos que puedan relacionarse con un país:
+
+| Idioma | Mercado base | Moneda nacional | Bandera |
+| --- | --- | --- | --- |
+| Inglés | Estados Unidos | Dólar estadounidense, USD, $ | Estados Unidos |
+| Hindi | India | Rupia india, INR, ₹ | India |
+| Español | México | Peso mexicano, MXN, MX$ | México |
+| Portugués | Brasil | Real brasileño, BRL, R$ | Brasil |
+| Árabe | Egipto | Libra egipcia, EGP, ج.م | Egipto |
+
+Traducir de forma natural los textos existentes y adaptar las monedas, banderas u otros elementos nacionales que ya estén presentes a su mercado correspondiente. No introducir banderas o monedas si la miniatura no las incluye. Conservar la identidad de los personajes, la composición aprobada, la acción y la jerarquía visual. Los símbolos propios de Roblox y los elementos sin relación nacional conservan su función.
+
+Mantener la rotulación legible, el sentido de lectura y la escritura correctos en devanagari y árabe. La localización del texto no implica voltear los personajes o cambiar la escena. Si la imagen aprobada no tiene texto, no añadir nuevos titulares por el hecho de localizarla.
+
+Entregar cinco imágenes independientes, una por idioma. Reutilizar la imagen aprobada cuando una versión no requiera cambios visuales; las cinco localizaciones no son cinco conceptos nuevos. El usuario puede modificar los mercados base para una entrega concreta.
+
 ## Dirección visual actual: seis referencias nuevas
 
 Muestra inicial de aplicación a Memo: [ver MEMO_NUEVO_ESTILO.png](MEMO_NUEVO_ESTILO.png). Esta imagen generada sirve como referencia del personaje con el nuevo acabado; las seis imágenes adjuntas por el usuario siguen siendo la referencia principal de estilo.
