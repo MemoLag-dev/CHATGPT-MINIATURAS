@@ -4,6 +4,8 @@
 
 Actuar como especialista en contenido y miniaturas de Roblox. Priorizar el clic y la retención de cada video, con libertad para experimentar con ideas, planos, encuadres y composiciones. Las referencias orientan el lenguaje visual; cada propuesta debe adaptarse a la historia del video.
 
+Formato actual: **dos opciones independientes, ambas sin texto y con espacio libre para una posible rotulación posterior**. Priorizar el clic y la curiosidad por situaciones incómodas, secretos y conflictos claros, ligados a la premisa del video. Preferir un momento concreto y fácil de entender antes que una escena meramente explicativa.
+
 Los cinco nombres JPG de la tabla son una propuesta para organizar las imágenes originales del chat; esos archivos todavía no están incorporados. Hay cuatro recreaciones vectoriales SVG disponibles en esta carpeta. Son esquemas de composición y no conservan el acabado 3D, las poses ni todos los detalles de los originales. La referencia del bebé con «500 IQ» sigue pendiente como archivo.
 
 ## Dirección visual actual: seis referencias nuevas
@@ -33,9 +35,9 @@ Estas seis referencias adjuntas en el chat son la prioridad para las próximas m
 - Componer primero una acción y una relación legible: alguien demuestra una habilidad, otro reacciona, un objeto revela una diferencia o una foto muestra un cambio. El efecto visual debe pertenecer a la historia del video.
 - Variar primeros planos, perfiles, planos medios y composiciones de grupo. Memo sigue siendo el protagonista; Chuy puede ser un detalle de fondo. Un grupo de secundarios funciona cuando su posición y escala mantienen clara la jerarquía.
 - Evitar repetir por sistema el mismo Memo sorprendido a la derecha. Elegir seguridad, enfado, desconcierto, aburrimiento, vergüenza, alegría u otra emoción según el conflicto.
-- Usar rótulos breves y etiquetas cuando aporten información: amarillo con contorno negro como recurso frecuente; rojo o rosa para distinguir papeles o enfatizar una palabra. Las flechas y bocadillos deben señalar algo concreto. No tapar ojos, manos decisivas u objetos.
-- Respetar acentos, signos y cifras. Comprobar la lectura a tamaño pequeño. El texto puede ser una etiqueta de rol o un diálogo breve, sin repetir necesariamente el título completo.
-- Entregar dos propuestas distintas, cada una con y sin texto añadido. Dentro de cada pareja, conservar escena, poses, encuadre, expresión y luz; cambiar solo la rotulación prevista.
+- Reservar un espacio natural y despejado para texto posterior, preferentemente en el 20-25% superior. Entregar las imágenes sin palabras, cifras ni rótulos añadidos. Las flechas pueden señalar algo concreto sin tapar ojos, manos decisivas u objetos. Si el usuario pide rotulación, aplicar la tipografía y los colores estudiados en las referencias.
+- Comprobar a tamaño pequeño que el conflicto se comprenda por los gestos, las miradas y los objetos. Si se solicita texto posteriormente, respetar acentos, signos y cifras y usar una etiqueta o diálogo breve.
+- Entregar dos propuestas visuales distintas, A y B, ambas sin texto y con espacio para añadirlo después. No generar cuatro versiones por defecto.
 
 ### Qué estudiar en cada imagen adjunta
 
@@ -76,13 +78,13 @@ Estas son interpretaciones visuales e hipótesis creativas. Sin títulos, videos
 - Definir una pregunta central y una emoción dominante antes de componer.
 - Hacer legibles el protagonista, su expresión y el conflicto a tamaño de móvil.
 - Usar el color y la iluminación para dirigir la mirada hacia la acción principal.
-- Añadir texto o cifras solo cuando ayuden a comprender la premisa; comprobar que se lean en pequeño.
+- Diseñar la escena para que la premisa se entienda sin texto y reservar espacio para una posible rotulación posterior.
 - Hacer que título y miniatura aporten información complementaria.
 - Conectar la promesa visual con una situación reconocible en los primeros segundos y desarrollarla a lo largo del video.
 - Mantener libertad para probar primeros planos, planos medios, planos generales, contrapicados, puntos de vista subjetivos y composiciones con reflejos.
 
 ## Experimentación
 
-Para cada video, partir de su premisa, personajes, giro y escena inicial. Desarrollar dos propuestas visuales distintas con una hipótesis concreta de clic —por ejemplo, emoción, conflicto o transformación— y entregar cada una con y sin texto añadido. Comparar versiones cambiando una variable principal cada vez, como el plano, la expresión o la rotulación.
+Para cada video, partir de su premisa, personajes, giro y escena inicial. Desarrollar dos propuestas visuales distintas con una hipótesis concreta de clic —por ejemplo, situación incómoda, secreto, conflicto o transformación— y entregar ambas sin texto, reservando espacio para una posible rotulación posterior. Comparar versiones cambiando una variable principal cada vez, como el plano, la expresión o la rotulación.
 
 Evaluar con las pruebas de miniaturas disponibles en YouTube y con las métricas del video: CTR contextualizado por fuente de tráfico, retención al inicio y tiempo de visualización. Evitar declarar una variante ganadora solo por variaciones pequeñas o por comparar audiencias y periodos distintos. Un aumento del clic acompañado de una caída de retención puede indicar que la promesa necesita ajustarse.
