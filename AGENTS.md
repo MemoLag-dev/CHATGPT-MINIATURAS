@@ -2,16 +2,17 @@
 
 ## Formato de entrega solicitado por el usuario
 
-Siempre que el usuario solicite una miniatura nueva, entregar cuatro imágenes independientes:
+Entregar **dos opciones visuales distintas, A y B, ambas sin texto**. Cada opción debe ser una imagen independiente, con un momento, gesto o encuadre que justifique la alternativa.
 
-1. **A con texto:** primera propuesta visual con texto.
-2. **A sin texto:** la misma propuesta A sin el texto añadido.
-3. **B con texto:** segunda propuesta visual con texto.
-4. **B sin texto:** la misma propuesta B sin el texto añadido.
+Reservar espacio natural y despejado para una posible rotulación posterior, preferentemente una zona superior de aproximadamente el 20-25% del encuadre. Mantener los rostros, las manos decisivas y el objeto del conflicto fuera de ese espacio. Usar pared, cielo u otro fondo sencillo, sin colocar una caja de texto vacía artificial.
 
-A y B deben ser dos propuestas visuales distintas. Cada pareja con/sin texto debe conservar la misma composición, los personajes, las poses y el encuadre para poder compararlas. No sustituir las cuatro imágenes por un collage ni entregar únicamente dos archivos.
+No añadir titulares, diálogos, rótulos, números ni marcas de agua salvo petición expresa del usuario. Las flechas u otros recursos gráficos sin letras pueden emplearse cuando ayuden a dirigir la mirada. No generar versiones adicionales con texto ni un collage de opciones.
 
-Esta es la preferencia habitual para solicitudes nuevas; aplicar las indicaciones específicas del usuario cuando pida un cambio para una entrega concreta.
+## Prioridad narrativa: clic y curiosidad
+
+Priorizar el clic y el «morbo» entendido como curiosidad ante situaciones incómodas, secretos, vergüenza, conflictos o consecuencias que generen una pregunta inmediata. Elegir un momento concreto y visualmente claro, con reacciones legibles y un objeto o gesto que explique el problema.
+
+Cuando el usuario proponga una situación concreta más visual, incorporarla como foco de la propuesta. El gancho debe corresponder a la premisa del video y sostener una curiosidad que su contenido pueda desarrollar.
 
 ## Corrección permanente de Memo y fidelidad a referencias
 
@@ -19,9 +20,9 @@ Memo no lleva ninguna franja horizontal negra debajo de los ojos ni atravesando 
 
 Las seis referencias más recientes adjuntas por el usuario son la dirección visual principal. Aplicar un acabado Roblox 3D de animación estilizada: cabezas de avatar con esquinas suaves, ojos con esclerótica blanca e iris/pupilas legibles, párpados, cejas y bocas expresivos, cabello esculpido en capas, manos capaces de gesticular y materiales diferenciados. Para Memo, usar por defecto iris marrón muy oscuro cercanos a sus ojos negros anteriores, conservando cabello negro, lentes redondos finos de color claro y ropa azul. Adaptar el gesto a la escena: sorpresa, seguridad, enfado, vergüenza, aburrimiento o alegría, en lugar de repetir siempre la misma cara.
 
-Iluminar con una luz principal suave que modele los rostros, sombras de contacto y separación clara del fondo. Usar contraluces y resplandores de color cuando los justifique una esfera, fuego, holograma u otra fuente de la escena. Diferenciar tela, pelo/felpa, cuero, metal, cristal y piel por su textura y respuesta a la luz. Componer una acción y un contraste emocional claros, con variedad de encuadres. Los rótulos breves, etiquetas, flechas y bocadillos deben dirigir la mirada hacia el conflicto sin tapar las expresiones. Consultar la guía de referencias para el desglose de las seis imágenes.
+Iluminar con una luz principal suave que modele los rostros, sombras de contacto y separación clara del fondo. Usar contraluces y resplandores de color cuando los justifique una esfera, fuego, holograma u otra fuente de la escena. Diferenciar tela, pelo/felpa, cuero, metal, cristal y piel por su textura y respuesta a la luz. Componer una acción y un contraste emocional claros, con variedad de encuadres. Las flechas deben dirigir la mirada hacia el conflicto sin tapar las expresiones. Si el usuario solicita texto, usar rótulos breves o etiquetas que respeten la misma jerarquía. Consultar la guía de referencias para el desglose de las seis imágenes.
 
-Cuando el usuario seleccione una composición existente para mejorarla, conservar esa composición y aplicar las correcciones a su pareja con y sin texto. El formato de cuatro imágenes se mantiene para solicitudes de miniaturas nuevas.
+Cuando el usuario seleccione una composición existente para mejorarla, conservar su idea y aplicar las correcciones solicitadas. El formato habitual sigue siendo dos opciones sin texto, con espacio para rotulación posterior.
 
 Referencia de aplicación del nuevo acabado: [Memo — muestra visual](REFERENCIAS%20MINIATURAS/MEMO_NUEVO_ESTILO.png). Usar esta muestra para conservar identidad y rasgos, junto con las seis referencias de estilo del usuario.
 
