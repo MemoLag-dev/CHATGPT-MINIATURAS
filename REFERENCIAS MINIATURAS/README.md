@@ -8,6 +8,9 @@ Los cinco nombres JPG de la tabla son una propuesta para organizar las imágenes
 
 ## Dirección visual actual: seis referencias nuevas
 
+Muestra inicial de aplicación a Memo: [ver MEMO_NUEVO_ESTILO.png](MEMO_NUEVO_ESTILO.png). Esta imagen generada sirve como referencia del personaje con el nuevo acabado; las seis imágenes adjuntas por el usuario siguen siendo la referencia principal de estilo.
+
+
 Estas seis referencias adjuntas en el chat son la prioridad para las próximas miniaturas. Las cinco imágenes iniciales, los SVG y los ejemplos generados anteriormente quedan como apoyo de composición. Este apartado registra el análisis; no afirma que los archivos de las nuevas imágenes estén subidos al repositorio.
 
 ### Rostros, proporciones e identidad

@@ -17,6 +17,9 @@ Memo no lleva ninguna franja horizontal negra debajo de los ojos ni atravesando 
 
 ## Dirección visual
 
+Muestra inicial del nuevo acabado de Memo: [MEMO_NUEVO_ESTILO.png](REFERENCIAS%20MINIATURAS/MEMO_NUEVO_ESTILO.png). Conserva cabello negro, lentes redondos y sudadera azul, con ojos de esclerótica blanca e iris marrón oscuro.
+
+
 Las seis referencias más recientes adjuntas por el usuario son la dirección visual principal. Aplicar un acabado Roblox 3D de animación estilizada: cabezas de avatar con esquinas suaves, ojos con esclerótica blanca e iris/pupilas legibles, párpados, cejas y bocas expresivos, cabello esculpido en capas, manos capaces de gesticular y materiales diferenciados. Para Memo, usar por defecto iris marrón muy oscuro cercanos a sus ojos negros anteriores, conservando cabello negro, lentes redondos finos de color claro y ropa azul. Adaptar el gesto a la escena: sorpresa, seguridad, enfado, vergüenza, aburrimiento o alegría, en lugar de repetir siempre la misma cara.
 
 Iluminar con una luz principal suave que modele los rostros, sombras de contacto y separación clara del fondo. Usar contraluces y resplandores de color cuando los justifique una esfera, fuego, holograma u otra fuente de la escena. Diferenciar tela, pelo/felpa, cuero, metal, cristal y piel por su textura y respuesta a la luz. Componer una acción y un contraste emocional claros, con variedad de encuadres. Los rótulos breves, etiquetas, flechas y bocadillos deben dirigir la mirada hacia el conflicto sin tapar las expresiones. Consultar la guía de referencias para el desglose de las seis imágenes.

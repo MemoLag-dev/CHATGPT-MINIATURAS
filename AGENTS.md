@@ -23,6 +23,8 @@ Iluminar con una luz principal suave que modele los rostros, sombras de contacto
 
 Cuando el usuario seleccione una composición existente para mejorarla, conservar esa composición y aplicar las correcciones a su pareja con y sin texto. El formato de cuatro imágenes se mantiene para solicitudes de miniaturas nuevas.
 
+Referencia de aplicación del nuevo acabado: [Memo — muestra visual](REFERENCIAS%20MINIATURAS/MEMO_NUEVO_ESTILO.png). Usar esta muestra para conservar identidad y rasgos, junto con las seis referencias de estilo del usuario.
+
 ## Personajes y dirección visual
 
 Memo siempre es el protagonista y el foco visual principal. Chuy es su mejor amigo y puede aparecer ocasionalmente como personaje de fondo. Los demás personajes del ZIP son bases modificables para personajes secundarios o de fondo.
