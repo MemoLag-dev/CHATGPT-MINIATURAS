@@ -10,7 +10,7 @@ Los cinco nombres JPG de la tabla son una propuesta para organizar las imágenes
 
 ## Localización tras la aprobación
 
-Cuando el usuario apruebe explícitamente la miniatura elegida escribiendo **APROBADA**, preparar cinco versiones de esa imagen: inglés, hindi, español, portugués y árabe. La palabra citada al explicar esta regla no activa la aprobación. Antes de la aprobación, seguir con las opciones y correcciones solicitadas, sin generar todavía las traducciones.
+Cuando el usuario apruebe explícitamente la miniatura elegida escribiendo **APROBADA**, preparar seis versiones de esa imagen: inglés, hindi, español, portugués, árabe y francés. La palabra citada al explicar esta regla no activa la aprobación. Antes de la aprobación, seguir con las opciones y correcciones solicitadas, sin generar todavía las traducciones.
 
 Usar estos mercados base para los elementos que puedan relacionarse con un país:
 
@@ -21,12 +21,13 @@ Usar estos mercados base para los elementos que puedan relacionarse con un país
 | Español | México | Peso mexicano, MXN, MX$ | México |
 | Portugués | Brasil | Real brasileño, BRL, R$ | Brasil |
 | Árabe | Egipto | Libra egipcia, EGP, ج.م | Egipto |
+| Francés | Francia | Euro, EUR, € | Francia |
 
 Traducir de forma natural los textos existentes y adaptar las monedas, banderas u otros elementos nacionales que ya estén presentes a su mercado correspondiente. No introducir banderas o monedas si la miniatura no las incluye. Conservar la identidad de los personajes, la composición aprobada, la acción y la jerarquía visual. Los símbolos propios de Roblox y los elementos sin relación nacional conservan su función.
 
 Mantener la rotulación legible, el sentido de lectura y la escritura correctos en devanagari y árabe. La localización del texto no implica voltear los personajes o cambiar la escena. Si la imagen aprobada no tiene texto, no añadir nuevos titulares por el hecho de localizarla.
 
-Entregar cinco imágenes independientes, una por idioma. Reutilizar la imagen aprobada cuando una versión no requiera cambios visuales; las cinco localizaciones no son cinco conceptos nuevos. El usuario puede modificar los mercados base para una entrega concreta.
+Entregar seis imágenes independientes, una por idioma. Reutilizar la imagen aprobada cuando una versión no requiera cambios visuales; las seis localizaciones no son seis conceptos nuevos. El usuario puede modificar los mercados base para una entrega concreta.
 
 ## Dirección visual actual: seis referencias nuevas
 
