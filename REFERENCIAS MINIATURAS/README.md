@@ -6,6 +6,45 @@ Actuar como especialista en contenido y miniaturas de Roblox. Priorizar el clic 
 
 Los cinco nombres JPG de la tabla son una propuesta para organizar las imágenes originales del chat; esos archivos todavía no están incorporados. Hay cuatro recreaciones vectoriales SVG disponibles en esta carpeta. Son esquemas de composición y no conservan el acabado 3D, las poses ni todos los detalles de los originales. La referencia del bebé con «500 IQ» sigue pendiente como archivo.
 
+## Dirección visual actual: seis referencias nuevas
+
+Estas seis referencias adjuntas en el chat son la prioridad para las próximas miniaturas. Las cinco imágenes iniciales, los SVG y los ejemplos generados anteriormente quedan como apoyo de composición. Este apartado registra el análisis; no afirma que los archivos de las nuevas imágenes estén subidos al repositorio.
+
+### Rostros, proporciones e identidad
+
+- Buscar un acabado Roblox 3D de animación estilizada, con cabezas de avatar de esquinas suaves, volumen facial claro, manos expresivas y cuerpos capaces de adoptar poses naturales dentro de la estética del canal.
+- Dibujar ojos con esclerótica blanca, iris y pupila definidos, párpados y brillos controlados. Cejas, dirección de la mirada y forma de la boca deben comunicar una emoción concreta. Se admiten guiños y ojos cerrados cuando corresponda al gesto.
+- Memo conserva cabello negro despeinado, lentes redondos de montura fina clara, piel morena clara y ropa azul como identidad habitual. Para los ojos elaborados, partir de iris marrón muy oscuro cercanos al negro anterior; mantener esa paleta consistente. Las lentes dejan ver los ojos.
+- Mantener la corrección permanente: Memo tiene piel limpia entre ojos y boca, sin franja horizontal negra debajo de los ojos ni atravesando los cristales. No confundir esa franja con los ojos, pupilas o cejas, que sí deben estar dibujados.
+- Usar peinados en capas con mechones reconocibles y volumen. La ropa y los accesorios de los protagonistas de las referencias sirven para estudiar materiales; la identidad de Memo y Chuy se toma de nuestros personajes.
+
+### Materiales y luz
+
+- Diferenciar el tejido de una sudadera o camisa, la felpa de un gorro, el cuero de una chaqueta, el metal de un peso, el cristal de una esfera y la piel suave. Elegir la escala de textura que corresponda a cada material.
+- Modelar las caras con luz principal suave, relleno y sombras de contacto legibles. Separar las siluetas del fondo mediante valores, color y, cuando convenga, contraluz.
+- Los brillos, partículas, humo y resplandores deben tener una causa en la escena: una esfera ilumina las manos, el fuego aporta luz cálida, un holograma tiene un contorno luminoso. Conservar la lectura de los ojos y la piel.
+- Mantener colores intensos y limpios, con fondos algo más simples que la acción principal. Usar contrastes cálido/frío y un color de acento que conduzca al objeto importante.
+
+### Narrativa, planos y rotulación
+
+- Componer primero una acción y una relación legible: alguien demuestra una habilidad, otro reacciona, un objeto revela una diferencia o una foto muestra un cambio. El efecto visual debe pertenecer a la historia del video.
+- Variar primeros planos, perfiles, planos medios y composiciones de grupo. Memo sigue siendo el protagonista; Chuy puede ser un detalle de fondo. Un grupo de secundarios funciona cuando su posición y escala mantienen clara la jerarquía.
+- Evitar repetir por sistema el mismo Memo sorprendido a la derecha. Elegir seguridad, enfado, desconcierto, aburrimiento, vergüenza, alegría u otra emoción según el conflicto.
+- Usar rótulos breves y etiquetas cuando aporten información: amarillo con contorno negro como recurso frecuente; rojo o rosa para distinguir papeles o enfatizar una palabra. Las flechas y bocadillos deben señalar algo concreto. No tapar ojos, manos decisivas u objetos.
+- Respetar acentos, signos y cifras. Comprobar la lectura a tamaño pequeño. El texto puede ser una etiqueta de rol o un diálogo breve, sin repetir necesariamente el título completo.
+- Entregar dos propuestas distintas, cada una con y sin texto añadido. Dentro de cada pareja, conservar escena, poses, encuadre, expresión y luz; cambiar solo la rotulación prevista.
+
+### Qué estudiar en cada imagen adjunta
+
+| Referencia | Rasgos que orientan el nuevo acabado |
+| --- | --- |
+| Laboratorio, esferas y «¡NO SIRVE! / DINERO» | Objeto dorado como foco, iluminación cálida sobre fondo azul, expresiones de confianza y burla, materiales distintos y grupo secundario organizado. |
+| Aula, «NOVIA / AMIGA» | Relación entre tres personajes, contraste de emociones, ropa con materiales reconocibles, rostros más elaborados y profundidad entre puerta y pupitres. |
+| Maestra de magia y «1er DÍA» | Diferencia de tamaño entre poderes, sorpresa frente a seguridad, etiquetas/flechas precisas y luz motivada por el fuego. |
+| Entrenamiento y pesos «80KG» | Posturas que comunican esfuerzo, contraste de capacidades, metal y ropa diferenciados, peso expresado mediante suelo y polvo, diálogo corto con énfasis de color. |
+| Holograma «CRUSH / ESPOSA» | Primer plano de reacción, dos figuras secundarias diferenciadas, resplandor reservado al holograma y etiquetas de rol concisas. |
+| Foto anterior y chica con vestido rojo | Contraste entre fotografía y figura actual, mirada dirigida, un solo objeto que explica la transformación y composición comprensible sin titular. |
+
 ## Archivos SVG disponibles
 
 | Referencia | Archivo |
@@ -41,6 +80,6 @@ Estas son interpretaciones visuales e hipótesis creativas. Sin títulos, videos
 
 ## Experimentación
 
-Para cada video, partir de su premisa, personajes, giro y escena inicial. Proponer tres direcciones con una hipótesis concreta por variante: emoción, conflicto o transformación. Seleccionar las más claras y comparar versiones cambiando una variable principal cada vez, como el plano, la expresión o el texto.
+Para cada video, partir de su premisa, personajes, giro y escena inicial. Desarrollar dos propuestas visuales distintas con una hipótesis concreta de clic —por ejemplo, emoción, conflicto o transformación— y entregar cada una con y sin texto añadido. Comparar versiones cambiando una variable principal cada vez, como el plano, la expresión o la rotulación.
 
 Evaluar con las pruebas de miniaturas disponibles en YouTube y con las métricas del video: CTR contextualizado por fuente de tráfico, retención al inicio y tiempo de visualización. Evitar declarar una variante ganadora solo por variaciones pequeñas o por comparar audiencias y periodos distintos. Un aumento del clic acompañado de una caída de retención puede indicar que la promesa necesita ajustarse.
